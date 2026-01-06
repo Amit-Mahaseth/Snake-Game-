@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<main>
+
+  <!-- INFO BAR -->
+  <div class="infos">
+    <div class="HighScore">
+      <h2>High Score:</h2>
+      <h2 class="HighScore-val">0</h2>
+    </div>
+    <div class="Score">
+      <h2>Score:</h2>
+      <h2 class="score-val">0</h2>
+    </div>
+    <div class="time">
+      <h2>Time:</h2>
+      <h2 class="timeval">0-0</h2>
+    </div>
+  </div>
+
+  <!-- GAME GRID -->
+  <div class="container"></div>
+
+  <!-- MODALS -->
+  <div class="modals">
+
+    <!-- START -->
+    <div class="start-game">
+      <h2>🐍 Welcome To Snake Game</h2>
+      <button class="btn Start-btn">Start Game</button>
+    </div>
+
+    <!-- GAME OVER -->
+    <div class="Game-over">
+      <h2 class="gameover-text">Game Over 💀</h2>
+
+      <p class="final-score">
+        Score: <span class="final-score-val">0</span>
+      </p>
+
+      <p class="congrats hidden">🎉 New High Score! 🎉</p>
+
+      <button class="btn Game-over-btn">Play Again</button>
+    </div>
+
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
